@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -24,12 +26,11 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,3 +42,5 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
+xHamster
