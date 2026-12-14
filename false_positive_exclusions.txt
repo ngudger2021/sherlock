@@ -6,19 +6,18 @@ Archive.org
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitLab
 Hashnode
-Houzz
 Hubski
 Instapaper
 Linktree
 Memrise
 ObservableHQ
 Odysee
-OurDJTalk
+Outgress
 PCGamer
 Rarible
 Realmeye
@@ -33,6 +32,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,6 +41,6 @@ hunting
 igromania
 interpals
 mercadolivre
-nnRU
+opennet
 phpRU
 social.tchncs.de
