@@ -1,13 +1,13 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
-Codecademy
 Codolio
+DEV Community
 DMOJ
 DeviantArt
 Discord.bio
@@ -47,4 +47,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
